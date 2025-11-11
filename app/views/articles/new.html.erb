@@ -1,0 +1,7 @@
+<div class="container mt-3 d-flex flex-column align-items-center">
+  <%= simple_form_for @article do |f| %>
+    <%= f.input :title %>
+    <%= f.input :content %>
+    <%= f.submit "Add article", class: 'btn btn-primary' %>
+  <% end %>
+</div>
